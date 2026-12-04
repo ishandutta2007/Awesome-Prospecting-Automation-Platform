@@ -86,6 +86,7 @@ Below is a curated collection of self-hosted email sequencers, AI SDR agents, le
 | **[OpenOutreach](https://github.com/eracle/OpenOutreach)** | [![Stars_Badge](https://img.shields.io/github/stars/eracle/OpenOutreach?style=social&color=white)](https://github.com/eracle/OpenOutreach/stargazers) | CLI-based open-source AI agent for B2B prospect discovery, deep company research, and target drafting. |
 | **[openleads](https://github.com/Samyrrrrrr990/openleads)** | [![Stars_Badge](https://img.shields.io/github/stars/Samyrrrrrr990/openleads?style=social&color=white)](https://github.com/Samyrrrrrr990/openleads/stargazers) | Free, self-hosted open-source alternative to Apollo.io for finding and verifying business emails. |
 | **[Sequencer](https://github.com/buricodes/sequencer)** | [![Stars_Badge](https://img.shields.io/github/stars/buricodes/sequencer?style=social&color=white)](https://github.com/buricodes/sequencer/stargazers) | Lightweight drag-and-drop outreach sequence builder with delay scheduling and template variables. |
+| **[GMapsScraper](https://github.com/gmapsscraper/gmapsscraper)** | [![Stars_Badge](https://img.shields.io/github/stars/gmapsscraper/gmapsscraper?style=social&color=white)](https://github.com/gmapsscraper/gmapsscraper/stargazers) | Open-source Google Maps scraper and lead extractor via Chrome extension, REST API, and MCP server for local business prospect lists. |
 
 ---
 
