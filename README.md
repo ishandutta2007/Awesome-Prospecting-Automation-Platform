@@ -64,6 +64,7 @@ Below is a curated index of leading commercial prospecting and outreach platform
 | **[Artisan AI](https://www.artisan.co/)** | AI SDR Ava for end-to-end prospect discovery, copy creation, and automated email sending. | **~$10M Valuation** ($2M ARR) | $300 / month | 7-day Free Trial upon qualification demo |
 | **[Persana AI](https://www.persana.ai/)** | Intelligent sales prospecting assistant leveraging fine-tuned LLMs and intent signals. | **~$5M Valuation** ($1M ARR) | $85 / month | 14-day Free Trial (500 enrichment credits) |
 | **[Octave](https://www.octavehq.com/)** | AI GTM platform for target account intelligence and personalized sales messaging. | **~$5M Valuation** ($1M ARR) | Custom (~$200 / month) | 14-day Free Trial upon request |
+| **[Leadsets](https://www.leadsets.ai/)** | B2B people and company data for AI agents: search, enrichment and work-email verification over a remote MCP server and REST API. | Undisclosed | $29 / month | Free plan (1,000 enrichments + 100 search records, no card) |
 
 ---
 
