@@ -64,6 +64,18 @@ Below is a curated index of leading commercial prospecting and outreach platform
 | **[Artisan AI](https://www.artisan.co/)** | AI SDR Ava for end-to-end prospect discovery, copy creation, and automated email sending. | **~$10M Valuation** ($2M ARR) | $300 / month | 7-day Free Trial upon qualification demo |
 | **[Persana AI](https://www.persana.ai/)** | Intelligent sales prospecting assistant leveraging fine-tuned LLMs and intent signals. | **~$5M Valuation** ($1M ARR) | $85 / month | 14-day Free Trial (500 enrichment credits) |
 | **[Octave](https://www.octavehq.com/)** | AI GTM platform for target account intelligence and personalized sales messaging. | **~$5M Valuation** ($1M ARR) | Custom (~$200 / month) | 14-day Free Trial upon request |
+| **[Keydrift](https://keydrift.dev)** | Keyword drift and SEO diagnostics monitoring tool | — | — | — |
+
+---
+
+## 🤝 How to Contribute
+
+Contributions are welcome! Please follow these simple guidelines:
+
+1. Fork the repository 🍴.
+2. Add your product or open-source tool to `README.md` following the established table structure.
+3. Ensure all pricing, star count badges, links, and market metrics are factual and up to date.
+4. Create a Pull Request with a clear summary of your additions 📝.
 
 ---
 
@@ -89,7 +101,7 @@ Below is a curated collection of self-hosted email sequencers, AI SDR agents, le
 
 ---
 
-## 🤝 How to Contribute
+
 
 Contributions are welcome! Please follow these simple guidelines:
 
